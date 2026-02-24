@@ -1,0 +1,29 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/mokhirdev
+    username: mokhirdev
+    password: mokhirdev123
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+
+upload:
+  server:
+    folder: C:/Users/Ziyo/Documents
+
+api:
+  jsonplaceholder: https://jsonplaceholder.typicode.com
+
+
+jwt:
+  token:
+    secret: "m/NnbvkX38/aPd2EG9OCMHx+U8THwlg1ET6Y5LGff2M="
+    validity: 86400000
